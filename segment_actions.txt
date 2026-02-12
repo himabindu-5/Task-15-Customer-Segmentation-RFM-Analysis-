@@ -1,0 +1,58 @@
+CUSTOMER SEGMENT ACTION PLAN
+RFM Customer Segmentation – Task 15
+
+
+1. Champions (High Recency, High Frequency, High Monetary)
+
+Business Strategy:
+- Offer exclusive VIP rewards and premium memberships.
+- Provide early access to new products and sales.
+- Launch referral programs to attract new customers.
+- Send personalized thank-you emails and loyalty bonuses.
+- Upsell premium or high-margin products.
+
+
+2. Loyal Customers (High Frequency, Moderate Recency)
+
+Business Strategy:
+- Provide loyalty discounts and reward points.
+- Offer bundle deals and cross-sell related products.
+- Send personalized email recommendations.
+- Introduce subscription-based services.
+- Encourage product reviews and testimonials.
+
+
+3. At Risk Customers (Low Recency, Previously High Frequency)
+
+Business Strategy:
+- Launch win-back campaigns with special discounts.
+- Send reminder emails about abandoned carts.
+- Offer limited-time offers to re-engage them.
+- Conduct feedback surveys to understand issues.
+- Provide exclusive comeback coupons.
+
+
+4. Potential Loyalists (Recent but Low Frequency)
+
+Business Strategy:
+- Send welcome offers and onboarding emails.
+- Provide small discounts on next purchase.
+- Recommend popular or trending products.
+- Encourage repeat purchase through email campaigns.
+- Offer first-time buyer benefits.
+
+
+5. Lost / Low Value Customers (Low Frequency, Low Monetary)
+
+Business Strategy:
+- Send awareness and promotional emails.
+- Offer basic discount coupons.
+- Run re-engagement campaigns.
+- Retarget through ads.
+- Reduce marketing spend if response is very low.
+
+
+-------------------------------------------------
+Conclusion:
+Different customer segments require different business strategies.
+Targeted marketing improves revenue, retention, and customer lifetime value.
